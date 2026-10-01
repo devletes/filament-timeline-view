@@ -231,6 +231,12 @@
     padding-right: calc(var(--spacing) * 5);
 }
 
+/* The actions are pinned to the top right corner, over the card: a title long
+   enough to reach them would run underneath, so it keeps clear and wraps. */
+.ftv-card-with-actions .ftv-card-title {
+    padding-right: 4.5rem;
+}
+
 .ftv-card-layout {
     display: block;
 }

@@ -9,7 +9,7 @@ Render Filament Tables as a chronological timeline. Adds two table macros (`->as
 
 ## Requirements
 
-- PHP `^8.2`
+- PHP `^8.3`
 - Filament Tables `^5.0` (the package only requires `filament/tables`; `filament/filament` is not needed unless you embed the timeline in a panel)
 
 ## Installation
